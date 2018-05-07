@@ -1,5 +1,7 @@
 ### Welcome to the Advance Card, a Power BI custom visual wiki!
 
+**_This wiki is still work in progress._**
+
 Fields for this visual
 * [Data field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#data-field)
 * [Tooltip fields](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#tooltip-field)
