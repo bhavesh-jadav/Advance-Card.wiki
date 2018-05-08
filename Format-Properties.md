@@ -63,7 +63,8 @@ By default this property is disabled. If enabled, this property will be used to 
 * **Category Label**: If enabled, applies conditional formatting to category label.
 * **Prefix Label**: If enabled, applies conditional formatting to prefix label.
 * **Postfix Label**: If enabled applies conditional formatting to postfix label.
-Below fields will be generated based on No. of Conditions value. For e.g. No. of Conditions is specified as 3, then below fields will be generated 3 times.
+
+Below fields will be generated based on **No. of Conditions** value. For e.g. No. of Conditions is specified as 3, then below fields will be generated 3 times.
 * **If Value is**: Select conditions such as >, >=, =, <, <=.
 * **Value**: Enter value which will be compared.
 * **Then Color**: Change foreground color of data label, category label, prefix label and postfix label(based on selection) if condition is true.
@@ -71,7 +72,7 @@ Below fields will be generated based on No. of Conditions value. For e.g. No. of
 
 ## Show Tooltip
 By default this property is disabled. If enabled, visaul will display tooltip based on value added in **Tooltip Field** and following fields.
-* **Title**: Enter title for custom content.
+* **Title**: Enter title for custom text content.
 * **Content**: Enter text content.
 
 ## About
