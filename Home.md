@@ -12,7 +12,7 @@ Format properties for this visual.
 * [Category Label](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#category-label)
 * [Prefix Label](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#prefix-label)
 * [Postfix Label](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#postfix-label)
-* [Show Background](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#show-background)
+* [Fill](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#show-background)
 * [Show Stroke](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#show-stroke)
 * [Conditions](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#conditions)
 * [Show Tooltip](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#show-tooltip)
