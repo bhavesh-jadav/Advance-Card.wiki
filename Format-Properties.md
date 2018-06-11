@@ -36,8 +36,8 @@ By default, this property is turned off. If you turn this property on and enter 
 * **Bold**: Enabling this makes data field value bold.
 * **Italic**: Enabling this makes data field value italic.
 
-## Show Background
-Specify background properties for visual. This background property differs from default Power BI **Background** property. You can use this background property in conjunction with Power BI **Background** property.
+## Fill
+Specify background or fill properties for visual. This background property differs from default Power BI **Background** property. You can use this fill property in conjunction with Power BI **Background** property.
 * **Color**: Select color for card background.
 
 ## Show Stroke
