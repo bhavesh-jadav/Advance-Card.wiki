@@ -57,7 +57,7 @@ By default this property is disabled. If enabled, it will display stroke around 
 * **Bottom Right Inward**: Flip bottom right round corner.
 
 ## Conditions
-By default this property is disabled. If enabled, this property will be used to apply conditional formatting to visual. By default it uses **Data Field** value to compare. But if there is some numeric field is added in **Condition Field**, then that field value will be use to compare with specified conditions.
+By default this property is disabled. If enabled, this property will be used to apply conditional formatting to visual. By default it uses **Data Field** value to compare. But if there is some numeric field is added in **Condition Field**, then that field value will be use to compare with specified conditions. The conditions are evaluated from top to bottom i.e. as soon as one condition becomes true, conditions after that will not be evaluated.
 * **No. of Conditions**: Specify number of conditions to be used for conditional formatting.
 * **Data Label**: If enabled, applies conditional formatting to data label.
 * **Category Label**: If enabled, applies conditional formatting to category label.
