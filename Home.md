@@ -8,6 +8,7 @@ Fields for this visual
 * [Condition field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#condition-field)
 
 Format properties for this visual.
+* [General](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#general)
 * [Data Label](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#data-label)
 * [Category Label](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#category-label)
 * [Prefix Label](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#prefix-label)
