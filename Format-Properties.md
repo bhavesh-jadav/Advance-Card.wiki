@@ -1,3 +1,8 @@
+## General
+There are two extra settings that are present in **General** section.
+* **Alignment**: Align content of card to either left, right or center.
+* **Alignment Spacing**: Defines spacing from border when content is left or right align.
+
 ## Data Label
 This property allow you to change how main data is being displayed on visual.
 * **Color**: Select color for main data field.
