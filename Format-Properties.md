@@ -69,7 +69,7 @@ By default this property is disabled. If enabled, this property will be used to 
 * **Prefix Label**: If enabled, applies conditional formatting to prefix label.
 * **Postfix Label**: If enabled applies conditional formatting to postfix label.  
 
-**Note**: If you just want to change background color, then turn off all 4 label properties mentioned above and select color in **Then Background Color** as mentioned below.
+**Note**: If you just want to change background color, then turn off all 4 label properties mentioned above and select color in **Then Background Color** as mentioned below. **Fill needs to enabled for background color to work in Conditions.**
 
 Below fields will be generated based on **No. of Conditions** value. For e.g. No. of Conditions is specified as 3, then below fields will be generated 3 times.
 * **If Value is**: Select conditions such as >, >=, =, <, <=.
