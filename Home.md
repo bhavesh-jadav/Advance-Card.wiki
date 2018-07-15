@@ -1,7 +1,7 @@
 ### Welcome to the Advance Card, a Power BI custom visual wiki!
 
 _This wiki is work in progress._  
-_Wiki is based on **v1.0.6** of Advance Card visual. Please note that once visual is updated on Appsource, it takes additional 2 weeks to appear updated verison on Power BI_
+_Wiki is based on **v1.0.6** of Advance Card visual. Please note that once visual is updated on Appsource, it takes additional 2 weeks to appear updated verison on Power BI._
 
 Fields for this visual
 * [Data field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#data-field)
