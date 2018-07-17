@@ -1,5 +1,7 @@
 ### Welcome to the Advance Card, a Power BI custom visual wiki!
 
+**There is bug in v1.0.6 where conditional formatting does not work with only Data field. Fix is deployed and will be available soon. Workaround for this issue is to add same field that you added in Data field into Condition field and conditional formatting will work as expected.**
+
 _This wiki is work in progress._  
 _Wiki is based on **v1.0.6** of Advance Card visual. Please note that once visual is updated on Appsource, it takes additional 2 weeks to appear updated verison on Power BI._
 
