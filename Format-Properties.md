@@ -77,7 +77,7 @@ Below fields will be generated based on **No. of Conditions** value. For e.g. No
 * **Then Foreground Color**: Change foreground color of data label, category label, prefix label and postfix label(based on selection) if condition is true.
 * **Then Background Color**: Change background color if condition true.
 
-## Show Tooltip
+## Tooltip
 By default this property is disabled. If enabled, visaul will display tooltip based on value added in **Tooltip Field** and following fields.
 * **Title**: Enter title for custom text content.
 * **Content**: Enter text content.  
