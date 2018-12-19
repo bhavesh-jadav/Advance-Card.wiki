@@ -17,5 +17,5 @@ Format properties for this visual.
 * [Fill](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#fill)
 * [Show Stroke](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#show-stroke)
 * [Conditions](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#conditions)
-* [Tooltip](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#show-tooltip)
+* [Tooltip](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#tooltip)
 * [About](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#about)
