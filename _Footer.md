@@ -1,0 +1,1 @@
+Visit [my blog](http://bhaveshjadav.in/) for more Power BI related things.
