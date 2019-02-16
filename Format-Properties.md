@@ -44,6 +44,11 @@ By default, this property is turned off. If you turn this property on and enter 
 ## Fill
 Specify background or fill properties for visual. This fill property differs from default Power BI **Background** property. You can use this **Fill** property in conjunction with Power BI **Background** property.
 * **Color**: Select fill color for card background.
+* **Show Image**: If enabled it will show image in the background based on **Image URL** and **Image Padding**.
+* **Image URL**: Will appear when **Show Image** is enabled. Specify the absolute URL of the image.
+* **Image Padding**: Specify image padding from border in px.
+
+You can specify both fill color and Background image. Image will be on top of fill color and conditional formatting will still apply to fill color.
 
 ## Show Stroke
 By default this property is disabled. If enabled, it will display stroke around visual based on following settings. This is different from default **Border** property of Power BI. 
@@ -87,4 +92,4 @@ There will be extra properties generated based on numeric field present in Toolt
 ## About
 This section will contain information about this visual and some useful links.
 * **Version**: Version of the visual that you are using.
-* **Help URL**: Link to website with documentations.
+* **Help URL**: Link to website with documentation.
