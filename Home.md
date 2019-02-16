@@ -7,6 +7,8 @@ Fields for this visual
 * [Data field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#data-field)
 * [Tooltip fields](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#tooltip-field)
 * [Condition field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields#condition-field)
+* [Prefix field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields/#prefix-field)
+* [Postfix field](https://github.com/bhavesh-jadav/Advance-Card/wiki/Fields/#postfix-field)
 
 Format properties for this visual.
 * [General](https://github.com/bhavesh-jadav/Advance-Card/wiki/Format-Properties#general)
